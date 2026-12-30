@@ -1,0 +1,32 @@
+{
+  "name": "rag-chunk-xray",
+  "version": "1.0.0",
+  "description": "Visual RAG chunking & BM25 retrieval debugger — compare fixed, recursive, and Markdown-aware chunking on English, code, and Arabic documents.",
+  "type": "module",
+  "bin": {
+    "rag-chunk-xray": "./bin/rag-chunk-xray.mjs"
+  },
+  "exports": {
+    ".": "./src/chunker.mjs",
+    "./retriever": "./src/retriever.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node ./bin/rag-chunk-xray.mjs ./examples/sample-doc.md --query \"rate limit retry\""
+  },
+  "keywords": [
+    "rag",
+    "chunking",
+    "bm25",
+    "llm",
+    "ai-engineering",
+    "retrieval",
+    "arabic-nlp",
+    "markdown"
+  ],
+  "author": "sandrosyahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
